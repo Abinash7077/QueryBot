@@ -14,7 +14,8 @@ export default function Home() {
   const [error, setError] = useState(null);
 
   // API Base URL
-  const API_BASE_URL = 'http://localhost:8001';
+  //const API_BASE_URL = 'http://localhost:8001';
+  const API_BASE_URL = 'https://multisearchgenapp-bhh8fwf8e9b7exhp.canadacentral-01.azurewebsites.net';
 
   // Handle Search
   const handleSearch = async () => {
